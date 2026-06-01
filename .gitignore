@@ -1,0 +1,11 @@
+target/
+*.log
+
+# Contains live credentials — use env overrides or a secrets manager
+src/main/resources/application.properties
+
+.idea/
+*.iml
+.vscode/
+.claude/
+.mvn/
